@@ -70,7 +70,7 @@
           to me because it has you in it.
         </p>
         <div id="photo-gallery" class="photo-gallery" aria-label="Photo gallery">
-          <!-- Add your memory photos here. -->
+          <!-- Gallery cards are added by js/gallery.js. -->
         </div>
       </section>
 
@@ -90,8 +90,14 @@
       </section>
     </main>
 
-    <aside class="music-controls" aria-label="Background music">
-      <audio id="bg-music" src="./assets/music/our-song.mp3" loop preload="none"></audio>
+    <aside class="music-controls" aria-label="Background music controls">
+      <audio
+        id="bg-music"
+        src="./assets/music/our-song.mp3"
+        autoplay
+        loop
+        preload="auto"
+      ></audio>
       <button
         id="music-toggle"
         type="button"
@@ -109,7 +115,6 @@
       id="lightbox"
       class="lightbox"
       aria-labelledby="lightbox-caption"
-      aria-modal="true"
     >
       <button
         id="lightbox-close"
@@ -130,7 +135,7 @@
       </button>
 
       <figure class="lightbox__figure">
-        <img id="lightbox-image" src="" alt="">
+        <img id="lightbox-image" alt="">
         <figcaption id="lightbox-caption"></figcaption>
       </figure>
 
