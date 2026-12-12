@@ -1,1 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8eee8">
+    <meta name="description" content="A little something made with love for Miray.">
+    <title>A Letter For Miray</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script type="module" src="./js/script.js"></script>
+  </head>
+  <body>
+    <main>
+      <section id="intro" class="intro" aria-labelledby="intro-title">
+        <p>A little something for you...</p>
+        <h1 id="intro-title">For Miray</h1>
 
+        <div class="envelope" aria-hidden="true">
+          <div class="envelope__flap"></div>
+          <div class="envelope__letter"></div>
+          <div class="envelope__seal">
+            <span class="heart">♥</span>
+          </div>
+        </div>
+
+        <button id="open-letter" type="button">Open your letter</button>
+      </section>
+
+      <section
+        id="letter-section"
+        class="letter-section"
+        aria-labelledby="letter-title"
+        hidden
+      >
+        <article class="letter">
+          <h2 id="letter-title">My dearest Miray</h2>
+
+          <!-- Replace this placeholder with your own letter. -->
+          <div class="letter__body">
+            <p>
+              I wanted to make you something small to remind you how much joy
+              you bring into my life. Even ordinary days feel a little brighter
+              with you in them.
+            </p>
+            <p>
+              Thank you for all the laughter, the little moments, and the
+              memories we keep making. I hope this brings a smile to your face,
+              just as you bring one to mine.
+            </p>
+          </div>
+
+          <p class="letter__signature">
+            With all my love,<br>
+            Yours,
+          </p>
+
+          <button id="to-gallery" type="button">Our little memories</button>
+        </article>
+      </section>
+
+      <section
+        id="gallery-section"
+        class="gallery-section"
+        aria-labelledby="gallery-title"
+        hidden
+      >
+        <h2 id="gallery-title">A collection of little moments</h2>
+        <p>
+          A few favorite memories, gathered together. Each one means the world
+          to me because it has you in it.
+        </p>
+        <div id="photo-gallery" class="photo-gallery" aria-label="Photo gallery">
+          <!-- Add your memory photos here. -->
+        </div>
+      </section>
+
+      <section
+        id="ending-section"
+        class="ending-section"
+        aria-labelledby="ending-title"
+        hidden
+      >
+        <h2 id="ending-title">Always, Miray</h2>
+        <!-- Customize this final message however you like. -->
+        <p>
+          No matter where life takes us, I’ll always be grateful for the
+          moments we share.
+        </p>
+        <span class="ending__heart" aria-hidden="true">♥</span>
+      </section>
+    </main>
+
+    <aside class="music-controls" aria-label="Background music">
+      <audio id="bg-music" src="./assets/music/our-song.mp3" loop preload="none"></audio>
+      <button
+        id="music-toggle"
+        type="button"
+        aria-pressed="false"
+        aria-label="Play background music"
+      >
+        Play music
+      </button>
+      <span id="music-status" role="status" aria-live="polite">
+        Music is off
+      </span>
+    </aside>
+
+    <dialog
+      id="lightbox"
+      class="lightbox"
+      aria-labelledby="lightbox-caption"
+      aria-modal="true"
+    >
+      <button
+        id="lightbox-close"
+        class="lightbox__close"
+        type="button"
+        aria-label="Close image"
+      >
+        Close
+      </button>
+
+      <button
+        id="lightbox-prev"
+        class="lightbox__prev"
+        type="button"
+        aria-label="Show previous image"
+      >
+        Previous
+      </button>
+
+      <figure class="lightbox__figure">
+        <img id="lightbox-image" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+
+      <button
+        id="lightbox-next"
+        class="lightbox__next"
+        type="button"
+        aria-label="Show next image"
+      >
+        Next
+      </button>
+    </dialog>
+  </body>
+</html>
